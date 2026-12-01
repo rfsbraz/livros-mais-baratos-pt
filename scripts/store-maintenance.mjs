@@ -108,7 +108,7 @@ for (const store of ['chrome', 'edge', 'firefox']) {
             `https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/${encodeURIComponent(cfg.id)}?hl=${encodeURIComponent(language)}`
           )
         ).json();
-        live = { summary: data.shortDescrição, description: data.description };
+        live = { summary: data.shortDescription, description: data.description };
       } else {
         const data = await (
           await request(
