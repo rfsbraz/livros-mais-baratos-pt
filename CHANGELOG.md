@@ -27,6 +27,14 @@
 - Tratar campos ISBN de editoras, hífenes Unicode, preços de venda apresentados e pesquisa Mundo Fantasma.
 - Documentar testes reais, falhas de acesso e limitações por loja, com amostras reconstruídas e testes de regressão no navegador.
 
+## [0.1.12](https://github.com/rfsbraz/livros-mais-baratos-pt/compare/v0.1.11...v0.1.12) (2026-12-18)
+
+
+### Correções
+
+* **deps:** bump cross-spawn to 7.1.2 for GHSA-ghv9-86vm-4v8m ([#111](https://github.com/rfsbraz/livros-mais-baratos-pt/issues/111)) ([7e47445](https://github.com/rfsbraz/livros-mais-baratos-pt/commit/7e4744540a7cb4ab0872adb6cbf28355e5d285c4))
+* **stores:** ler shortDescription da API pública do Edge ([#110](https://github.com/rfsbraz/livros-mais-baratos-pt/issues/110)) ([650baba](https://github.com/rfsbraz/livros-mais-baratos-pt/commit/650babaa0e2387634ba8d3a9d8fd3c12d2bf3d17))
+
 ## [0.1.11](https://github.com/rfsbraz/livros-mais-baratos-pt/compare/v0.1.10...v0.1.11) (2026-11-26)
 
 
