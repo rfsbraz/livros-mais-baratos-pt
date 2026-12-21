@@ -56,9 +56,6 @@
   "engines": {
     "node": ">=22.13.0"
   },
-  "overrides": {
-    "minimatch": "11.0.1"
-  },
   "description": "Comparação de preços de livros por ISBN em livrarias portuguesas, para Chrome, Firefox e Edge.",
   "repository": {
     "type": "git",

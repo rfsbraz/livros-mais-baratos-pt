@@ -60,7 +60,7 @@ Segue o modelo de PR e responde de forma construtiva à revisão. Um responsáve
 
 ## Dependências e imagens
 
-A extensão não distribui dependências npm em execução. As ferramentas estão fixadas em `package-lock.json`; inclui alterações ao manifesto e ao ficheiro de versões no mesmo commit. A substituição temporária de minimatch por 11.0.1 corrige GHSA-g3hv-75wg-m249. Só a retires quando as dependências originais resolverem uma versão corrigida e as verificações continuarem a passar.
+A extensão não distribui dependências npm em execução. As ferramentas estão fixadas em `package-lock.json`; inclui alterações ao manifesto e ao ficheiro de versões no mesmo commit.
 
 Ícones e composições originais usam a licença do projeto. As capturas identificam os preços de demonstração. Consulta os [avisos sobre terceiros](THIRD_PARTY_NOTICES.md). Regenera os materiais com `npm run store-listing:assets`; altera também as fontes dos textos gerados para que as traduções persistam.
 
