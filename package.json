@@ -43,15 +43,15 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "playwright": "1.66.0",
+    "playwright": "1.66.1",
     "playwright-webextext": "^0.0.5",
     "prettier": "^3.10.3",
     "tslib": "^2.9.1",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "engines": {
     "node": ">=22.13.0"
